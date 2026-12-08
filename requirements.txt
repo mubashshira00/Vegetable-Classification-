@@ -1,0 +1,9 @@
+streamlit>=1.40
+numpy<2.3
+pandas
+pillow
+opencv-python-headless
+scikit-image
+scikit-learn==1.6.1
+joblib
+tensorflow-cpu
